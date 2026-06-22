@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.pyc
+*.xlsx
+dashboard-data.json
+dashboard-data-min.json
+read_excel.js
+debug_sheets.py
