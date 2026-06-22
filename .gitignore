@@ -6,3 +6,5 @@ dashboard-data.json
 dashboard-data-min.json
 read_excel.js
 debug_sheets.py
+
+.vercel
